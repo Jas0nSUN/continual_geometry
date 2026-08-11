@@ -6,4 +6,5 @@ authors:
     given-names: "Authors"
 version: "0.2.0"
 date-released: "2026-04-28"
-repository-code: "https://example.com/continual-geometry"
+license: "MIT"
+repository-code: "https://github.com/Jas0nSUN/continual_geometry"
