@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+dist/
+build/
+
+# Local environments
+.venv/
+venv/
+env/
+.env
+
+# macOS / editors
+.DS_Store
+.idea/
+.vscode/
+
+# Experiment products
+data/
+outputs/
+wandb/
+runs/
+
+# Large result mirrors; JSON run records are the authoritative format.
+*.csv
+*.parquet

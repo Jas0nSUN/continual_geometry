@@ -1,0 +1,124 @@
+{
+  "SplitCIFAR100": {
+    "classIL": {
+      "derpp": {
+        "override": {
+          "alpha": 0.05,
+          "batch_size_mem": 64,
+          "beta": 0.3
+        },
+        "selected_metrics": {
+          "final_prototype_drift": 0.6003207564353943,
+          "forgetting": NaN,
+          "mean_final_acc": 0.3102,
+          "mean_retention_gap": 0.4852
+        },
+        "selected_run_name": "SplitCIFAR100_classIL_derpp_m1000_s0_btune000",
+        "selector_metric": {
+          "primary": "mean_final_acc",
+          "tie_break_1": "forgetting (lower better)",
+          "tie_break_2": "mean_retention_gap (lower better)",
+          "tie_break_3": "final_prototype_drift (lower better)"
+        }
+      },
+      "er_ace": {
+        "override": {
+          "batch_size_mem": 32
+        },
+        "selected_metrics": {
+          "final_prototype_drift": 0.6365252733230591,
+          "forgetting": NaN,
+          "mean_final_acc": 0.33199999999999996,
+          "mean_retention_gap": 0.23850000000000005
+        },
+        "selected_run_name": "SplitCIFAR100_classIL_er_ace_m1000_s0_btune000",
+        "selector_metric": {
+          "primary": "mean_final_acc",
+          "tie_break_1": "forgetting (lower better)",
+          "tie_break_2": "mean_retention_gap (lower better)",
+          "tie_break_3": "final_prototype_drift (lower better)"
+        }
+      },
+      "mir": {
+        "override": {
+          "batch_size_mem": 64,
+          "subsample": 512
+        },
+        "selected_metrics": {
+          "final_prototype_drift": 0.6968910098075867,
+          "forgetting": NaN,
+          "mean_final_acc": 0.2502,
+          "mean_retention_gap": 0.37140000000000006
+        },
+        "selected_run_name": "SplitCIFAR100_classIL_mir_m1000_s0_btune002",
+        "selector_metric": {
+          "primary": "mean_final_acc",
+          "tie_break_1": "forgetting (lower better)",
+          "tie_break_2": "mean_retention_gap (lower better)",
+          "tie_break_3": "final_prototype_drift (lower better)"
+        }
+      }
+    }
+  },
+  "SplitTinyImageNet": {
+    "classIL": {
+      "derpp": {
+        "override": {
+          "alpha": 0.1,
+          "batch_size_mem": 32,
+          "beta": 0.5
+        },
+        "selected_metrics": {
+          "final_prototype_drift": 0.8324837684631348,
+          "forgetting": NaN,
+          "mean_final_acc": 0.0929,
+          "mean_retention_gap": 0.625
+        },
+        "selected_run_name": "SplitTinyImageNet_classIL_derpp_m2000_s0_btune004",
+        "selector_metric": {
+          "primary": "mean_final_acc",
+          "tie_break_1": "forgetting (lower better)",
+          "tie_break_2": "mean_retention_gap (lower better)",
+          "tie_break_3": "final_prototype_drift (lower better)"
+        }
+      },
+      "er_ace": {
+        "override": {
+          "batch_size_mem": 64
+        },
+        "selected_metrics": {
+          "final_prototype_drift": 0.8924682140350342,
+          "forgetting": NaN,
+          "mean_final_acc": 0.1608,
+          "mean_retention_gap": 0.2972
+        },
+        "selected_run_name": "SplitTinyImageNet_classIL_er_ace_m2000_s0_btune001",
+        "selector_metric": {
+          "primary": "mean_final_acc",
+          "tie_break_1": "forgetting (lower better)",
+          "tie_break_2": "mean_retention_gap (lower better)",
+          "tie_break_3": "final_prototype_drift (lower better)"
+        }
+      },
+      "mir": {
+        "override": {
+          "batch_size_mem": 64,
+          "subsample": 256
+        },
+        "selected_metrics": {
+          "final_prototype_drift": 0.903310239315033,
+          "forgetting": NaN,
+          "mean_final_acc": 0.10699999999999998,
+          "mean_retention_gap": 0.34209999999999996
+        },
+        "selected_run_name": "SplitTinyImageNet_classIL_mir_m2000_s0_btune000",
+        "selector_metric": {
+          "primary": "mean_final_acc",
+          "tie_break_1": "forgetting (lower better)",
+          "tie_break_2": "mean_retention_gap (lower better)",
+          "tie_break_3": "final_prototype_drift (lower better)"
+        }
+      }
+    }
+  }
+}

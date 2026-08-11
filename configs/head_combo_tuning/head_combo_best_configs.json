@@ -1,0 +1,590 @@
+{
+  "SplitCIFAR100": {
+    "classIL": {
+      "derpp_cosine": {
+        "override": {
+          "alpha": 0.1,
+          "batch_size_mem": 64,
+          "beta": 0.5,
+          "head_lr_mult": 1,
+          "tau": 0.07
+        },
+        "selected_metrics": {
+          "final_margin_feature_term": -0.15858705341815948,
+          "final_margin_interaction_term": -0.17975649237632751,
+          "final_prototype_drift": 0.7659239768981934,
+          "mean_final_acc": 0.3048,
+          "mean_forgetting": 0.5254,
+          "mean_retention_gap": 0.5253999999999999
+        },
+        "selected_run_name": "SplitCIFAR100_classIL_derpp_cosine_m1000_s0_frontier_hcombo_tuning_tune006",
+        "selected_tuning_family": "common_head",
+        "selected_tuning_index": 6,
+        "selection_note": "Selected from the uploaded 190-run strict/common-head tuning results; no VFS controller-only candidates were present in this result bundle.",
+        "selector_metric": {
+          "primary": "mean_final_acc",
+          "tie_break_1": "mean_forgetting (lower better)",
+          "tie_break_2": "mean_retention_gap (lower better)",
+          "tie_break_3": "final_prototype_drift (lower better)",
+          "tie_break_4": "final_margin_interaction_term (higher better)"
+        }
+      },
+      "derpp_geo": {
+        "override": {
+          "alpha": 0.1,
+          "batch_size_mem": 64,
+          "beta": 0.5,
+          "head_lr_mult": 1,
+          "tau": 0.07
+        },
+        "selected_metrics": {
+          "final_margin_feature_term": -0.2145709991455078,
+          "final_margin_interaction_term": -0.05151592195034027,
+          "final_prototype_drift": 0.0354180708527565,
+          "mean_final_acc": 0.3313,
+          "mean_forgetting": 0.4907,
+          "mean_retention_gap": 0.4907000000000001
+        },
+        "selected_run_name": "SplitCIFAR100_classIL_derpp_geo_m1000_s0_frontier_hcombo_tuning_tune006",
+        "selected_tuning_family": "common_head",
+        "selected_tuning_index": 6,
+        "selection_note": "Selected from the uploaded 190-run strict/common-head tuning results; no VFS controller-only candidates were present in this result bundle.",
+        "selector_metric": {
+          "primary": "mean_final_acc",
+          "tie_break_1": "mean_forgetting (lower better)",
+          "tie_break_2": "mean_retention_gap (lower better)",
+          "tie_break_3": "final_prototype_drift (lower better)",
+          "tie_break_4": "final_margin_interaction_term (higher better)"
+        }
+      },
+      "derpp_geo_rsgd": {
+        "override": {
+          "alpha": 0.1,
+          "batch_size_mem": 128,
+          "beta": 0.5,
+          "head_lr_mult": 1,
+          "tau": 0.1
+        },
+        "selected_metrics": {
+          "final_margin_feature_term": -0.15638604760169983,
+          "final_margin_interaction_term": -0.1506953239440918,
+          "final_prototype_drift": 0.5501125454902649,
+          "mean_final_acc": 0.30600000000000005,
+          "mean_forgetting": 0.5166,
+          "mean_retention_gap": 0.5165999999999998
+        },
+        "selected_run_name": "SplitCIFAR100_classIL_derpp_geo_rsgd_m1000_s0_frontier_hcombo_tuning_tune005",
+        "selected_tuning_family": "base_strategy",
+        "selected_tuning_index": 5,
+        "selection_note": "Selected from the uploaded 190-run strict/common-head tuning results; no VFS controller-only candidates were present in this result bundle.",
+        "selector_metric": {
+          "primary": "mean_final_acc",
+          "tie_break_1": "mean_forgetting (lower better)",
+          "tie_break_2": "mean_retention_gap (lower better)",
+          "tie_break_3": "final_prototype_drift (lower better)",
+          "tie_break_4": "final_margin_interaction_term (higher better)"
+        }
+      },
+      "derpp_spr": {
+        "override": {
+          "alpha": 0.1,
+          "batch_size_mem": 64,
+          "beta": 0.5,
+          "head_lr_mult": 1,
+          "tau": 0.07
+        },
+        "selected_metrics": {
+          "final_margin_feature_term": -0.1634921282529831,
+          "final_margin_interaction_term": -0.06918593496084213,
+          "final_prototype_drift": 0.5923296213150024,
+          "mean_final_acc": 0.3157,
+          "mean_forgetting": 0.5061,
+          "mean_retention_gap": 0.5061
+        },
+        "selected_run_name": "SplitCIFAR100_classIL_derpp_spr_m1000_s0_frontier_hcombo_tuning_tune006",
+        "selected_tuning_family": "common_head",
+        "selected_tuning_index": 6,
+        "selection_note": "Selected from the uploaded 190-run strict/common-head tuning results; no VFS controller-only candidates were present in this result bundle.",
+        "selector_metric": {
+          "primary": "mean_final_acc",
+          "tie_break_1": "mean_forgetting (lower better)",
+          "tie_break_2": "mean_retention_gap (lower better)",
+          "tie_break_3": "final_prototype_drift (lower better)",
+          "tie_break_4": "final_margin_interaction_term (higher better)"
+        }
+      },
+      "derpp_vfs_spr_pp": {
+        "override": {
+          "alpha": 0.3,
+          "batch_size_mem": 64,
+          "beta": 0.5,
+          "conflict_eta": 0.9,
+          "conflict_lambda_min": 0.22,
+          "field_balance_eta": 0.12,
+          "field_balance_max_bias": 1,
+          "field_deficit_weight": 0.8,
+          "head_lr_mult": 1,
+          "state_ema_beta": 0.9,
+          "tau": 0.1,
+          "trust_region_max_deg": 28,
+          "trust_region_min_deg": 8,
+          "vulnerability_alpha": 0.45,
+          "vulnerability_beta": 0.2
+        },
+        "selected_metrics": {
+          "final_margin_feature_term": -0.24641452729701996,
+          "final_margin_interaction_term": -0.15397557616233826,
+          "final_prototype_drift": 0.48871514201164246,
+          "mean_final_acc": 0.3012,
+          "mean_forgetting": 0.5359999999999999,
+          "mean_retention_gap": 0.5359999999999999
+        },
+        "selected_run_name": "SplitCIFAR100_classIL_derpp_vfs_spr_pp_m1000_s0_frontier_hcombo_tuning_tune002",
+        "selected_tuning_family": "base_strategy",
+        "selected_tuning_index": 2,
+        "selection_note": "Selected from the uploaded 190-run strict/common-head tuning results; no VFS controller-only candidates were present in this result bundle.",
+        "selector_metric": {
+          "primary": "mean_final_acc",
+          "tie_break_1": "mean_forgetting (lower better)",
+          "tie_break_2": "mean_retention_gap (lower better)",
+          "tie_break_3": "final_prototype_drift (lower better)",
+          "tie_break_4": "final_margin_interaction_term (higher better)"
+        }
+      },
+      "erace_cosine": {
+        "override": {
+          "batch_size_mem": 64,
+          "head_lr_mult": 1,
+          "tau": 0.1
+        },
+        "selected_metrics": {
+          "final_margin_feature_term": -0.04969634860754013,
+          "final_margin_interaction_term": -0.10532990097999573,
+          "final_prototype_drift": 0.7477981448173523,
+          "mean_final_acc": 0.40099999999999997,
+          "mean_forgetting": 0.31849999999999995,
+          "mean_retention_gap": 0.31850000000000006
+        },
+        "selected_run_name": "SplitCIFAR100_classIL_erace_cosine_m1000_s0_frontier_hcombo_tuning_tune001",
+        "selected_tuning_family": "base_strategy",
+        "selected_tuning_index": 1,
+        "selection_note": "Selected from the uploaded 190-run strict/common-head tuning results; no VFS controller-only candidates were present in this result bundle.",
+        "selector_metric": {
+          "primary": "mean_final_acc",
+          "tie_break_1": "mean_forgetting (lower better)",
+          "tie_break_2": "mean_retention_gap (lower better)",
+          "tie_break_3": "final_prototype_drift (lower better)",
+          "tie_break_4": "final_margin_interaction_term (higher better)"
+        }
+      },
+      "erace_geo": {
+        "override": {
+          "batch_size_mem": 64,
+          "head_lr_mult": 1,
+          "tau": 0.07
+        },
+        "selected_metrics": {
+          "final_margin_feature_term": -0.09662400186061859,
+          "final_margin_interaction_term": -0.007327665109187365,
+          "final_prototype_drift": 0.028162017464637756,
+          "mean_final_acc": 0.41369999999999996,
+          "mean_forgetting": 0.3036,
+          "mean_retention_gap": 0.3036000000000001
+        },
+        "selected_run_name": "SplitCIFAR100_classIL_erace_geo_m1000_s0_frontier_hcombo_tuning_tune003",
+        "selected_tuning_family": "common_head",
+        "selected_tuning_index": 3,
+        "selection_note": "Selected from the uploaded 190-run strict/common-head tuning results; no VFS controller-only candidates were present in this result bundle.",
+        "selector_metric": {
+          "primary": "mean_final_acc",
+          "tie_break_1": "mean_forgetting (lower better)",
+          "tie_break_2": "mean_retention_gap (lower better)",
+          "tie_break_3": "final_prototype_drift (lower better)",
+          "tie_break_4": "final_margin_interaction_term (higher better)"
+        }
+      },
+      "erace_geo_rsgd": {
+        "override": {
+          "batch_size_mem": 128,
+          "head_lr_mult": 1,
+          "tau": 0.1
+        },
+        "selected_metrics": {
+          "final_margin_feature_term": -0.11881468445062637,
+          "final_margin_interaction_term": -0.03540896624326706,
+          "final_prototype_drift": 0.441089928150177,
+          "mean_final_acc": 0.41000000000000003,
+          "mean_forgetting": 0.3079,
+          "mean_retention_gap": 0.30789999999999995
+        },
+        "selected_run_name": "SplitCIFAR100_classIL_erace_geo_rsgd_m1000_s0_frontier_hcombo_tuning_tune002",
+        "selected_tuning_family": "base_strategy",
+        "selected_tuning_index": 2,
+        "selection_note": "Selected from the uploaded 190-run strict/common-head tuning results; no VFS controller-only candidates were present in this result bundle.",
+        "selector_metric": {
+          "primary": "mean_final_acc",
+          "tie_break_1": "mean_forgetting (lower better)",
+          "tie_break_2": "mean_retention_gap (lower better)",
+          "tie_break_3": "final_prototype_drift (lower better)",
+          "tie_break_4": "final_margin_interaction_term (higher better)"
+        }
+      },
+      "erace_spr": {
+        "override": {
+          "batch_size_mem": 32,
+          "head_lr_mult": 1,
+          "tau": 0.1
+        },
+        "selected_metrics": {
+          "final_margin_feature_term": -0.10464772582054138,
+          "final_margin_interaction_term": -0.04603562504053116,
+          "final_prototype_drift": 0.5194509625434875,
+          "mean_final_acc": 0.4093,
+          "mean_forgetting": 0.29690000000000005,
+          "mean_retention_gap": 0.29359999999999997
+        },
+        "selected_run_name": "SplitCIFAR100_classIL_erace_spr_m1000_s0_frontier_hcombo_tuning_tune000",
+        "selected_tuning_family": "base_strategy",
+        "selected_tuning_index": 0,
+        "selection_note": "Selected from the uploaded 190-run strict/common-head tuning results; no VFS controller-only candidates were present in this result bundle.",
+        "selector_metric": {
+          "primary": "mean_final_acc",
+          "tie_break_1": "mean_forgetting (lower better)",
+          "tie_break_2": "mean_retention_gap (lower better)",
+          "tie_break_3": "final_prototype_drift (lower better)",
+          "tie_break_4": "final_margin_interaction_term (higher better)"
+        }
+      },
+      "erace_vfs_spr_pp": {
+        "override": {
+          "batch_size_mem": 32,
+          "conflict_eta": 0.9,
+          "conflict_lambda_min": 0.22,
+          "field_balance_eta": 0.12,
+          "field_balance_max_bias": 1,
+          "field_deficit_weight": 0.8,
+          "head_lr_mult": 1,
+          "state_ema_beta": 0.9,
+          "tau": 0.1,
+          "trust_region_max_deg": 28,
+          "trust_region_min_deg": 8,
+          "vulnerability_alpha": 0.45,
+          "vulnerability_beta": 0.2
+        },
+        "selected_metrics": {
+          "final_margin_feature_term": -0.10041658580303192,
+          "final_margin_interaction_term": -0.05058569088578224,
+          "final_prototype_drift": 0.511920690536499,
+          "mean_final_acc": 0.40990000000000004,
+          "mean_forgetting": 0.3096,
+          "mean_retention_gap": 0.3096
+        },
+        "selected_run_name": "SplitCIFAR100_classIL_erace_vfs_spr_pp_m1000_s0_frontier_hcombo_tuning_tune000",
+        "selected_tuning_family": "base_strategy",
+        "selected_tuning_index": 0,
+        "selection_note": "Selected from the uploaded 190-run strict/common-head tuning results; no VFS controller-only candidates were present in this result bundle.",
+        "selector_metric": {
+          "primary": "mean_final_acc",
+          "tie_break_1": "mean_forgetting (lower better)",
+          "tie_break_2": "mean_retention_gap (lower better)",
+          "tie_break_3": "final_prototype_drift (lower better)",
+          "tie_break_4": "final_margin_interaction_term (higher better)"
+        }
+      }
+    }
+  },
+  "SplitTinyImageNet": {
+    "classIL": {
+      "derpp_cosine": {
+        "override": {
+          "alpha": 0.1,
+          "batch_size_mem": 32,
+          "beta": 0.5,
+          "head_lr_mult": 1,
+          "tau": 0.1
+        },
+        "selected_metrics": {
+          "final_margin_feature_term": -0.15742994844913483,
+          "final_margin_interaction_term": -0.36454784870147705,
+          "final_prototype_drift": 0.8542412519454956,
+          "mean_final_acc": 0.09430000000000001,
+          "mean_forgetting": 0.6226999999999999,
+          "mean_retention_gap": 0.6226999999999999
+        },
+        "selected_run_name": "SplitTinyImageNet_classIL_derpp_cosine_m2000_s0_frontier_hcombo_tuning_tune004",
+        "selected_tuning_family": "base_strategy",
+        "selected_tuning_index": 4,
+        "selection_note": "Selected from the uploaded 190-run strict/common-head tuning results; no VFS controller-only candidates were present in this result bundle.",
+        "selector_metric": {
+          "primary": "mean_final_acc",
+          "tie_break_1": "mean_forgetting (lower better)",
+          "tie_break_2": "mean_retention_gap (lower better)",
+          "tie_break_3": "final_prototype_drift (lower better)",
+          "tie_break_4": "final_margin_interaction_term (higher better)"
+        }
+      },
+      "derpp_geo": {
+        "override": {
+          "alpha": 0.1,
+          "batch_size_mem": 32,
+          "beta": 0.5,
+          "head_lr_mult": 1,
+          "tau": 0.1
+        },
+        "selected_metrics": {
+          "final_margin_feature_term": -0.534286379814148,
+          "final_margin_interaction_term": -0.0724862739443779,
+          "final_prototype_drift": 0.08326977491378784,
+          "mean_final_acc": 0.09709999999999999,
+          "mean_forgetting": 0.6155,
+          "mean_retention_gap": 0.6155
+        },
+        "selected_run_name": "SplitTinyImageNet_classIL_derpp_geo_m2000_s0_frontier_hcombo_tuning_tune004",
+        "selected_tuning_family": "base_strategy",
+        "selected_tuning_index": 4,
+        "selection_note": "Selected from the uploaded 190-run strict/common-head tuning results; no VFS controller-only candidates were present in this result bundle.",
+        "selector_metric": {
+          "primary": "mean_final_acc",
+          "tie_break_1": "mean_forgetting (lower better)",
+          "tie_break_2": "mean_retention_gap (lower better)",
+          "tie_break_3": "final_prototype_drift (lower better)",
+          "tie_break_4": "final_margin_interaction_term (higher better)"
+        }
+      },
+      "derpp_geo_rsgd": {
+        "override": {
+          "alpha": 0.3,
+          "batch_size_mem": 64,
+          "beta": 0.5,
+          "head_lr_mult": 1,
+          "tau": 0.1
+        },
+        "selected_metrics": {
+          "final_margin_feature_term": -0.2982109487056732,
+          "final_margin_interaction_term": -0.27157753705978394,
+          "final_prototype_drift": 0.5501002669334412,
+          "mean_final_acc": 0.09459999999999999,
+          "mean_forgetting": 0.6182000000000001,
+          "mean_retention_gap": 0.6182
+        },
+        "selected_run_name": "SplitTinyImageNet_classIL_derpp_geo_rsgd_m2000_s0_frontier_hcombo_tuning_tune002",
+        "selected_tuning_family": "base_strategy",
+        "selected_tuning_index": 2,
+        "selection_note": "Selected from the uploaded 190-run strict/common-head tuning results; no VFS controller-only candidates were present in this result bundle.",
+        "selector_metric": {
+          "primary": "mean_final_acc",
+          "tie_break_1": "mean_forgetting (lower better)",
+          "tie_break_2": "mean_retention_gap (lower better)",
+          "tie_break_3": "final_prototype_drift (lower better)",
+          "tie_break_4": "final_margin_interaction_term (higher better)"
+        }
+      },
+      "derpp_spr": {
+        "override": {
+          "alpha": 0.1,
+          "batch_size_mem": 64,
+          "beta": 0.5,
+          "head_lr_mult": 1,
+          "tau": 0.07
+        },
+        "selected_metrics": {
+          "final_margin_feature_term": -0.2689517140388489,
+          "final_margin_interaction_term": -0.237086683511734,
+          "final_prototype_drift": 0.5415657162666321,
+          "mean_final_acc": 0.09700000000000002,
+          "mean_forgetting": 0.6274,
+          "mean_retention_gap": 0.6274
+        },
+        "selected_run_name": "SplitTinyImageNet_classIL_derpp_spr_m2000_s0_frontier_hcombo_tuning_tune006",
+        "selected_tuning_family": "common_head",
+        "selected_tuning_index": 6,
+        "selection_note": "Selected from the uploaded 190-run strict/common-head tuning results; no VFS controller-only candidates were present in this result bundle.",
+        "selector_metric": {
+          "primary": "mean_final_acc",
+          "tie_break_1": "mean_forgetting (lower better)",
+          "tie_break_2": "mean_retention_gap (lower better)",
+          "tie_break_3": "final_prototype_drift (lower better)",
+          "tie_break_4": "final_margin_interaction_term (higher better)"
+        }
+      },
+      "derpp_vfs_spr_pp": {
+        "override": {
+          "alpha": 0.1,
+          "batch_size_mem": 64,
+          "beta": 0.5,
+          "conflict_eta": 0.9,
+          "conflict_lambda_min": 0.22,
+          "field_balance_eta": 0.12,
+          "field_balance_max_bias": 1,
+          "field_deficit_weight": 0.8,
+          "head_lr_mult": 4,
+          "state_ema_beta": 0.9,
+          "tau": 0.1,
+          "trust_region_max_deg": 28,
+          "trust_region_min_deg": 8,
+          "vulnerability_alpha": 0.45,
+          "vulnerability_beta": 0.2
+        },
+        "selected_metrics": {
+          "final_margin_feature_term": -0.06965040415525436,
+          "final_margin_interaction_term": -0.49149590730667114,
+          "final_prototype_drift": 0.8819994330406189,
+          "mean_final_acc": 0.1085,
+          "mean_forgetting": 0.6186999999999999,
+          "mean_retention_gap": 0.6187
+        },
+        "selected_run_name": "SplitTinyImageNet_classIL_derpp_vfs_spr_pp_m2000_s0_frontier_hcombo_tuning_tune010",
+        "selected_tuning_family": "common_head",
+        "selected_tuning_index": 10,
+        "selection_note": "Selected from the uploaded 190-run strict/common-head tuning results; no VFS controller-only candidates were present in this result bundle.",
+        "selector_metric": {
+          "primary": "mean_final_acc",
+          "tie_break_1": "mean_forgetting (lower better)",
+          "tie_break_2": "mean_retention_gap (lower better)",
+          "tie_break_3": "final_prototype_drift (lower better)",
+          "tie_break_4": "final_margin_interaction_term (higher better)"
+        }
+      },
+      "erace_cosine": {
+        "override": {
+          "batch_size_mem": 64,
+          "head_lr_mult": 1,
+          "tau": 0.07
+        },
+        "selected_metrics": {
+          "final_margin_feature_term": -0.0438774935901165,
+          "final_margin_interaction_term": -0.2575358748435974,
+          "final_prototype_drift": 0.8575769662857056,
+          "mean_final_acc": 0.1709,
+          "mean_forgetting": 0.35529999999999995,
+          "mean_retention_gap": 0.3553
+        },
+        "selected_run_name": "SplitTinyImageNet_classIL_erace_cosine_m2000_s0_frontier_hcombo_tuning_tune003",
+        "selected_tuning_family": "common_head",
+        "selected_tuning_index": 3,
+        "selection_note": "Selected from the uploaded 190-run strict/common-head tuning results; no VFS controller-only candidates were present in this result bundle.",
+        "selector_metric": {
+          "primary": "mean_final_acc",
+          "tie_break_1": "mean_forgetting (lower better)",
+          "tie_break_2": "mean_retention_gap (lower better)",
+          "tie_break_3": "final_prototype_drift (lower better)",
+          "tie_break_4": "final_margin_interaction_term (higher better)"
+        }
+      },
+      "erace_geo": {
+        "override": {
+          "batch_size_mem": 64,
+          "head_lr_mult": 4,
+          "tau": 0.1
+        },
+        "selected_metrics": {
+          "final_margin_feature_term": -0.3204841613769531,
+          "final_margin_interaction_term": -0.11081790924072266,
+          "final_prototype_drift": 0.19859381020069122,
+          "mean_final_acc": 0.1617,
+          "mean_forgetting": 0.4085,
+          "mean_retention_gap": 0.40850000000000003
+        },
+        "selected_run_name": "SplitTinyImageNet_classIL_erace_geo_m2000_s0_frontier_hcombo_tuning_tune007",
+        "selected_tuning_family": "common_head",
+        "selected_tuning_index": 7,
+        "selection_note": "Selected from the uploaded 190-run strict/common-head tuning results; no VFS controller-only candidates were present in this result bundle.",
+        "selector_metric": {
+          "primary": "mean_final_acc",
+          "tie_break_1": "mean_forgetting (lower better)",
+          "tie_break_2": "mean_retention_gap (lower better)",
+          "tie_break_3": "final_prototype_drift (lower better)",
+          "tie_break_4": "final_margin_interaction_term (higher better)"
+        }
+      },
+      "erace_geo_rsgd": {
+        "override": {
+          "batch_size_mem": 64,
+          "head_lr_mult": 1,
+          "tau": 0.07
+        },
+        "selected_metrics": {
+          "final_margin_feature_term": -0.19553858041763306,
+          "final_margin_interaction_term": -0.12448371946811676,
+          "final_prototype_drift": 0.4156980812549591,
+          "mean_final_acc": 0.16160000000000002,
+          "mean_forgetting": 0.3778,
+          "mean_retention_gap": 0.37779999999999997
+        },
+        "selected_run_name": "SplitTinyImageNet_classIL_erace_geo_rsgd_m2000_s0_frontier_hcombo_tuning_tune003",
+        "selected_tuning_family": "common_head",
+        "selected_tuning_index": 3,
+        "selection_note": "Selected from the uploaded 190-run strict/common-head tuning results; no VFS controller-only candidates were present in this result bundle.",
+        "selector_metric": {
+          "primary": "mean_final_acc",
+          "tie_break_1": "mean_forgetting (lower better)",
+          "tie_break_2": "mean_retention_gap (lower better)",
+          "tie_break_3": "final_prototype_drift (lower better)",
+          "tie_break_4": "final_margin_interaction_term (higher better)"
+        }
+      },
+      "erace_spr": {
+        "override": {
+          "batch_size_mem": 64,
+          "head_lr_mult": 1,
+          "tau": 0.07
+        },
+        "selected_metrics": {
+          "final_margin_feature_term": -0.1738678365945816,
+          "final_margin_interaction_term": -0.12938405573368073,
+          "final_prototype_drift": 0.4065839350223541,
+          "mean_final_acc": 0.1638,
+          "mean_forgetting": 0.37179999999999996,
+          "mean_retention_gap": 0.37179999999999996
+        },
+        "selected_run_name": "SplitTinyImageNet_classIL_erace_spr_m2000_s0_frontier_hcombo_tuning_tune003",
+        "selected_tuning_family": "common_head",
+        "selected_tuning_index": 3,
+        "selection_note": "Selected from the uploaded 190-run strict/common-head tuning results; no VFS controller-only candidates were present in this result bundle.",
+        "selector_metric": {
+          "primary": "mean_final_acc",
+          "tie_break_1": "mean_forgetting (lower better)",
+          "tie_break_2": "mean_retention_gap (lower better)",
+          "tie_break_3": "final_prototype_drift (lower better)",
+          "tie_break_4": "final_margin_interaction_term (higher better)"
+        }
+      },
+      "erace_vfs_spr_pp": {
+        "override": {
+          "batch_size_mem": 64,
+          "conflict_eta": 0.9,
+          "conflict_lambda_min": 0.22,
+          "field_balance_eta": 0.12,
+          "field_balance_max_bias": 1,
+          "field_deficit_weight": 0.8,
+          "head_lr_mult": 1,
+          "state_ema_beta": 0.9,
+          "tau": 0.07,
+          "trust_region_max_deg": 28,
+          "trust_region_min_deg": 8,
+          "vulnerability_alpha": 0.45,
+          "vulnerability_beta": 0.2
+        },
+        "selected_metrics": {
+          "final_margin_feature_term": -0.18432645499706268,
+          "final_margin_interaction_term": -0.12408672273159027,
+          "final_prototype_drift": 0.4030126929283142,
+          "mean_final_acc": 0.1637,
+          "mean_forgetting": 0.3778,
+          "mean_retention_gap": 0.37779999999999997
+        },
+        "selected_run_name": "SplitTinyImageNet_classIL_erace_vfs_spr_pp_m2000_s0_frontier_hcombo_tuning_tune003",
+        "selected_tuning_family": "common_head",
+        "selected_tuning_index": 3,
+        "selection_note": "Selected from the uploaded 190-run strict/common-head tuning results; no VFS controller-only candidates were present in this result bundle.",
+        "selector_metric": {
+          "primary": "mean_final_acc",
+          "tie_break_1": "mean_forgetting (lower better)",
+          "tie_break_2": "mean_retention_gap (lower better)",
+          "tie_break_3": "final_prototype_drift (lower better)",
+          "tie_break_4": "final_margin_interaction_term (higher better)"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,60 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "continual-geometry"
+version = "0.2.0"
+description = "Controlled cosine-head replay experiments for continual learning."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+  { name = "Anonymous Authors" }
+]
+keywords = [
+  "continual learning",
+  "experience replay",
+  "class-incremental learning",
+  "cosine classifier",
+  "mechanism analysis"
+]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Science/Research",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence"
+]
+# The full CUDA/PyTorch stack is pinned in requirements.txt and environment.yml.
+# Keeping runtime dependencies empty prevents pip from silently replacing a
+# working PyTorch installation during editable installs.
+dependencies = []
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8",
+  "ruff>=0.6"
+]
+
+[project.scripts]
+cg-run-suite = "continual_geometry.scripts.run_suite:main"
+cg-list-suite-specs = "continual_geometry.scripts.list_suite_specs:main"
+cg-aggregate-head-combo = "continual_geometry.scripts.aggregate_head_combo_results:main"
+cg-select-head-combo = "continual_geometry.scripts.select_head_combo_tuning:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["continual_geometry*"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

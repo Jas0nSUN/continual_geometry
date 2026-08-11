@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the accompanying paper."
+title: "Continual Geometry"
+authors:
+  - family-names: "Anonymous"
+    given-names: "Authors"
+version: "0.2.0"
+date-released: "2026-04-28"
+repository-code: "https://example.com/continual-geometry"

@@ -1,0 +1,8 @@
+include README.md
+include LICENSE
+include CITATION.cff
+include requirements.txt
+include environment.yml
+include paper_protocol_manifest.json
+recursive-include configs *.json
+recursive-include docs *.md

@@ -1,0 +1,46 @@
+{
+  "global": {
+    "axis_selection": {},
+    "override": {
+      "avalanche_version_pin": "0.6.0",
+      "conflict_eta": 0.9,
+      "conflict_lambda_min": 0.22,
+      "conflict_surgery": true,
+      "exploratory_overrides_enabled": false,
+      "field_balance": true,
+      "field_balance_beta": 0.9,
+      "field_balance_eta": 0.12,
+      "field_balance_max_bias": 1.0,
+      "field_balance_norm_eps": 1e-06,
+      "field_deficit_weight": 0.8,
+      "head_type": "prototype",
+      "head_update_mode": "retract",
+      "max_geometry_samples": 4096,
+      "mem_size": 1000,
+      "normalize_features": true,
+      "normalize_head": true,
+      "paper_protocol_name": "neurips_avalanche_locked",
+      "paper_protocol_version": "2026-04-02",
+      "probe_per_class": 8,
+      "protocol_source": "Avalanche SupervisedTemplate + ReplayPlugin with full VFS-SPR++ controller",
+      "replay_batch_size": 64,
+      "state_ema_beta": 0.9,
+      "storage_policy": "class_balanced",
+      "tau": 0.1,
+      "trust_region": true,
+      "trust_region_max_deg": 28.0,
+      "trust_region_min_deg": 8.0,
+      "tuning_source": "custom_from_user_results_locked",
+      "use_vulnerability": true,
+      "vulnerability_alpha": 0.45,
+      "vulnerability_beta": 0.2,
+      "vulnerability_old_only": true
+    },
+    "selector_metric": {
+      "primary": "mean_final_acc",
+      "tie_break_1": "forgetting (lower better)",
+      "tie_break_2": "mean_retention_gap (lower better)",
+      "tie_break_3": "final_prototype_drift (lower better)"
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "avalanche_version_pin": "0.6.0",
+  "baseline_defaults_locked": {
+    "agem": {
+      "sample_size": 512
+    },
+    "derpp": {
+      "alpha": 0.1,
+      "batch_size_mem": 64,
+      "beta": 0.5
+    },
+    "er_ace": {
+      "batch_size_mem": 64
+    },
+    "ewc": {
+      "ewc_lambda": 5.0,
+      "keep_importance_data": true,
+      "mode": "separate"
+    },
+    "lwf": {
+      "alpha": 1.0,
+      "temperature": 2.0
+    },
+    "mir": {
+      "batch_size_mem": 64,
+      "subsample": 512
+    },
+    "si": {
+      "eps": 1e-07,
+      "si_lambda": 5.0
+    }
+  },
+  "custom_locked_from_user_results": {
+    "vfs_spr_plus": {
+      "conflict_eta": 0.95,
+      "conflict_lambda_min": 0.2,
+      "field_balance_eta": 0.1,
+      "trust_region_max_deg": 32.0,
+      "trust_region_min_deg": 10.0,
+      "vulnerability_alpha": 0.65
+    },
+    "vfs_spr_pp": {
+      "conflict_eta": 0.9,
+      "conflict_lambda_min": 0.22,
+      "field_balance_eta": 0.12,
+      "field_deficit_weight": 0.8,
+      "trust_region_max_deg": 28.0,
+      "trust_region_min_deg": 8.0,
+      "vulnerability_alpha": 0.45,
+      "vulnerability_beta": 0.2
+    }
+  },
+  "paper_protocol_name": "neurips_avalanche_locked",
+  "paper_protocol_version": "2026-04-02",
+  "search_rule": "representative tuning setting only, then freeze and resweep full grid"
+}
